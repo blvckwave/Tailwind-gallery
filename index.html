@@ -25,13 +25,13 @@
 
                 <!--mobile menu button-->
                 <div class="md:hidden">
-                    <button id="menu-btn" class="text-gray-800 focus:outline-none">☰</button>
+                    <button id="menu-btn" class="text-gray-800 focus:outline-none text-2xl">☰</button>
                 </div>
             </div>
         </div>
 
         <!--mobile menu-->
-        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+        <div id="mobile-menu" class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out md:hidden bg-white shadow-lg">
              <a href="#home" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Home</a>
              <a href="#about" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">About</a>
              <a href="#services" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Services</a>
@@ -93,9 +93,12 @@
   <script>
     const menuBtn = document.getElementById('menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
+    let isOpen = false;
 
     menuBtn.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
+      isOpen = !isOpen;
+      mobileMenu.style.maxHeight = isOpen ? mobileMenu.scrollHeight + "px" : "0px";
+      menuBtn.textContent = isOpen ? '✖' : '☰';
     });
   </script>
 </body>
