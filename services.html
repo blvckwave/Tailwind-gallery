@@ -6,8 +6,8 @@
     <title>Services - Shotcallxr</title>
     <link href="style.css" rel="stylesheet">
 </head>
-<body class="bg-gray-100 p-6">
- <div class="pb-16">
+<body class="bg-gray-100">
+ 
     <!--navbar-->
     <nav class="bg-white shadow-md fixed w-full top-0 left-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -40,27 +40,43 @@
     </nav>
 
     <div class="mt-16"></div>
-    <!-- services section-->
-     <section class="max-w-6xl mx-auto text-center">
-        <h1 class="text-4xl font-bold text-gray-800 mb-8">Our Services</h1>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <!-- Service Card 1 -->
-            <div class="bg-white p-6 rounded-lg shadow-md">
-                <h2 class="text-xl font-semibold mb-2">Photography</h2>
-                <p class="text-gray-600">Professional photography services for all occasions.</p>
+    <!--page content-->
+    <div class="pt-20 max-w-6xl mx-auto px-4">
+
+        <!--hero section-->
+        <section class="text-center my-12">
+            <h1 class="text-3xl font-bold text-amber-800 mb-4">Our Services</h1>
+            <p class="text-gray-700 max-w-2xl mx-auto">We offer creative and professional services tailored to your needs, ensuring every product is unique and impactful.</p>
+        </section>
+
+        <!--services grid-->
+        <section class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 my-12">
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transform transition duration-300">
+                <img src="img/photography.jpg" alt="photography" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Photography</h3>
+                    <p class="text-gray-600 text-sm">Capturing your moments with precision and creativity, ensuring lasting memories.</p>
+                </div>
             </div>
-            <!-- Service Card 2 -->
-            <div class="bg-white p-6 rounded-lg shadow-md">
-                <h2 class="text-xl font-semibold mb-2">Design</h2>
-                <p class="text-gray-600">Creative design solutions for your brand.</p>
+
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transform transition duration-300">
+                <img src="img/videography.jpg" alt="videography" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Videography</h3>
+                    <p class="text-gray-600 text-sm">Professional video production for events, commercials, and storytelling.</p>
+                </div>
             </div>
-            <!-- Service Card 3 -->
-            <div class="bg-white p-6 rounded-lg shadow-md">
-                <h2 class="text-xl font-semibold mb-2">Development</h2>
-                <p class="text-gray-600">Custom web development solutions to meet your business needs.</p>
+
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transform transition duration-300">
+                <img src="img/graphic design.jpg" alt="graphic design" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Graphic Design</h3>
+                    <p class="text-gray-600 text-sm">Creative designs for branding, marketing, and digital media campaigns.</p>
+                </div>
             </div>
-        </div>
-     </section>
+        </section>
+
+    </div>
 
      <!--footer-->
   <footer class="bg-gray-900 border-t border-gray-700 fixed bottom-0 left-0 w-full">
@@ -98,6 +114,5 @@
       menuBtn.textContent = isOpen ? '✖' : '☰';
     });
   </script> 
- </div>
 </body>
 </html>
