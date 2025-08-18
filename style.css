@@ -426,6 +426,9 @@
   .py-12 {
     padding-block: calc(var(--spacing) * 12);
   }
+  .pt-10 {
+    padding-top: calc(var(--spacing) * 10);
+  }
   .pt-20 {
     padding-top: calc(var(--spacing) * 20);
   }
